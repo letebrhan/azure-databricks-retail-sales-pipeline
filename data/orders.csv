@@ -1,0 +1,25 @@
+order_id,customer_id,order_date,country,currency,payment_method,order_status
+1001,C001,2026-05-01,Italy,EUR,Credit Card,Completed
+1002,C002,2026-05-01,Italy,EUR,PayPal,Completed
+1003,C003,2026-05-02,Germany,EUR,Credit Card,Completed
+1004,C004,2026-05-02,France,EUR,Bank Transfer,Completed
+1005,C005,2026-05-03,Italy,EUR,Credit Card,Completed
+1006,C006,2026-05-03,Germany,EUR,PayPal,Completed
+1007,C007,2026-05-04,Italy,EUR,Cash,Completed
+1008,C008,2026-05-04,France,EUR,Cash,Completed
+1009,C009,2026-05-05,Italy,EUR,Credit Card,Completed
+1010,C010,2026-05-05,Germany,EUR,Bank Transfer,Completed
+1010,C010,2026-05-05,Germany,EUR,Bank Transfer,Completed
+1011,C011,2026-05-06,Italy,EUR,Credit Card,Completed
+1012,C012,invalid_date,France,EUR,PayPal,Completed
+1013,C013,2026-05-07,Italy,EUR,Cash,Completed
+1014,C014,2026-05-07,Germany,EUR,Cash,Completed
+1015,C015,2026-05-08,Italy,EUR,Credit Card,Completed
+1016,C016,2026-05-08,France,EUR,PayPal,Cancelled
+1017,C017,2026-05-09,Germany,EUR,Credit Card,Completed
+1018,C018,2026-05-09,Italy,EUR,Cash,Completed
+1019,C019,2026-05-10,France,USD,Credit Card,Completed
+1020,C020,2026-05-10,Germany,EUR,Bank Transfer,Completed
+1021,C021,2026-05-11,Italy,EUR,Credit Card,Completed
+1022,C022,2026-05-11,France,GBP,PayPal,Completed
+1023,C023,2026-05-12,Germany,EUR,Cash,Completed

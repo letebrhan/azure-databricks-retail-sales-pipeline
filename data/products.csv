@@ -1,0 +1,21 @@
+product_id,product_name,category,unit_cost,active_flag
+P001,Laptop,Electronics,800,true
+P002,Mouse,Electronics,10,true
+P003,Office Chair,Furniture,70,true
+P004,Desk,Furniture,160,true
+P005,Keyboard,Electronics,35,true
+P006,Monitor,Electronics,140,true
+P007,Notebook,Stationery,1,true
+P008,Pen,Stationery,0.3,true
+P009,Tablet,Electronics,350,true
+P010,Bookshelf,Furniture,90,true
+P011,Printer,Electronics,100,true
+P012,Desk Lamp,Furniture,20,true
+P013,USB Cable,Electronics,3,true
+P014,Paper,Stationery,0.1,true
+P015,Headphones,Electronics,40,true
+P016,Webcam,Electronics,30,false
+P017,Standing Desk,Furniture,250,true
+P018,Folder,Stationery,0.8,true
+P019,Smartphone,Electronics,500,true
+P020,Whiteboard,Office Supplies,60,true

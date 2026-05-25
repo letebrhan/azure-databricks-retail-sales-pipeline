@@ -1,0 +1,16 @@
+customer_id,customer_name,email,country,signup_date,customer_segment
+C001,Alice Johnson,alice@example.com,Italy,2025-01-15,Premium
+C002,Bob Smith,bob@example.com,Italy,2025-02-10,Standard
+C003,Charlie Brown,charlie@example.com,Germany,2025-02-18,Standard
+C004,Diana Green,diana@example.com,France,2025-03-05,Premium
+C005,Eva White,eva@example.com,Italy,2025-03-12,Premium
+C006,Frank Black,frank@example.com,Germany,2025-04-01,Standard
+C007,Grace Lee,grace@example.com,Italy,2025-04-15,Standard
+C008,Henry Adams,henry@example.com,France,2025-04-20,Standard
+C009,Ivy Clark,ivy@example.com,Italy,2025-05-01,Premium
+C010,Jack Wilson,jack@example.com,Germany,2025-05-02,Standard
+C011,,missing@example.com,Italy,2025-05-03,Standard
+C012,Lisa Martin,lisa@example.com,France,invalid_date,Premium
+C013,Mark Taylor,mark@example.com,Italy,2025-05-05,Standard
+C014,Nora Scott,nora@example.com,Germany,2025-05-06,Premium
+C015,Oscar King,oscar@example.com,Italy,2025-05-07,Standard

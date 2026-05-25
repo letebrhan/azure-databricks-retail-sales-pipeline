@@ -1,0 +1,6 @@
+return_id,order_id,product_id,return_date,return_quantity,return_reason
+R001,1002,P002,2026-05-03,1,Damaged
+R002,1006,P006,2026-05-06,1,Wrong item
+R003,1019,P019,2026-05-14,1,Customer changed mind
+R004,9999,P001,2026-05-15,1,Unknown order
+R005,1014,P014,invalid_date,2,Damaged
