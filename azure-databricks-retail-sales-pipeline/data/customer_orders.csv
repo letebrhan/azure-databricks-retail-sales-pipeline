@@ -1,0 +1,25 @@
+order_id,customer_id,customer_name,order_date,product,category,quantity,unit_price,country,payment_method,order_status
+1001,C001,Alice Johnson,2026-05-01,Laptop,Electronics,1,1200,Italy,Credit Card,Completed
+1002,C002,Bob Smith,2026-05-01,Mouse,Electronics,2,25,Italy,PayPal,Completed
+1003,C003,Charlie Brown,2026-05-02,Office Chair,Furniture,1,150,Germany,Credit Card,Completed
+1004,C004,Diana Green,2026-05-02,Desk,Furniture,1,300,France,Bank Transfer,Completed
+1005,C005,Eva White,2026-05-03,Keyboard,Electronics,1,80,Italy,Credit Card,Completed
+1006,C006,Frank Black,2026-05-03,Monitor,Electronics,2,250,Germany,PayPal,Completed
+1007,C007,Grace Lee,2026-05-04,Notebook,Stationery,5,3,Italy,Cash,Completed
+1008,C008,Henry Adams,2026-05-04,Pen,Stationery,10,1.5,France,Cash,Completed
+1009,C009,Ivy Clark,2026-05-05,Tablet,Electronics,1,600,Italy,Credit Card,Completed
+1010,C010,Jack Wilson,2026-05-05,Bookshelf,Furniture,1,200,Germany,Bank Transfer,Completed
+1010,C010,Jack Wilson,2026-05-05,Bookshelf,Furniture,1,200,Germany,Bank Transfer,Completed
+1011,C011,,2026-05-06,Printer,Electronics,1,180,Italy,Credit Card,Completed
+1012,C012,Lisa Martin,invalid_date,Desk Lamp,Furniture,1,45,France,PayPal,Completed
+1013,C013,Mark Taylor,2026-05-07,USB Cable,Electronics,-2,10,Italy,Cash,Completed
+1014,C014,Nora Scott,2026-05-07,Paper,Stationery,20,0.5,Germany,Cash,Completed
+1015,C015,Oscar King,2026-05-08,Headphones,Electronics,1,90,Italy,Credit Card,Completed
+1016,C016,Paul Young,2026-05-08,Webcam,Electronics,1,75,France,PayPal,Cancelled
+1017,C017,Rita Hall,2026-05-09,Standing Desk,Furniture,1,450,Germany,Credit Card,Completed
+1018,C018,Sam Scott,2026-05-09,Folder,Stationery,8,2,Italy,Cash,Completed
+1019,C019,Tina Moore,2026-05-10,Smartphone,Electronics,1,900,France,Credit Card,Completed
+1020,C020,Victor Hill,2026-05-10,Whiteboard,Office Supplies,1,120,Germany,Bank Transfer,Completed
+1021,C021,Wendy King,2026-05-11,Desk Chair,Furniture,0,180,Italy,Credit Card,Completed
+1022,C022,Yara Stone,2026-05-11,External Drive,Electronics,1,110,France,PayPal,Completed
+1023,C023,Zack Green,2026-05-12,Stapler,Stationery,3,7,Germany,Cash,Completed
